@@ -124,3 +124,15 @@ C:\Users\Aula\source\repos\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10
 C:\Users\Aula\source\repos\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.pdb
 C:\Users\Aula\source\repos\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.genruntimeconfig.cache
 C:\Users\Aula\source\repos\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\ref\p2-full-stack-2026.dll
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.csproj.AssemblyReference.cache
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.AssemblyInfoInputs.cache
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.AssemblyInfo.cs
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.csproj.CoreCompileInputs.cache
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.sourcelink.json
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.dll
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\refint\p2-full-stack-2026.dll
+C:\Users\Aula\Downloads\p2-full-stack-2026\p2-full-stack-2026\obj\Debug\net10.0\p2-full-stack-2026.pdb

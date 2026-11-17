@@ -1,5 +1,6 @@
 ﻿using p2_full_stack_2026.DTO;
 using p2_full_stack_2026.Entities;
+using p2_full_stack_2026.Exceptions;
 using p2_full_stack_2026.Interfaces;
 
 namespace p2_full_stack_2026.Services
@@ -40,14 +41,14 @@ namespace p2_full_stack_2026.Services
 
             if (autor == null)
             {
-                throw new Exception($"Autor com ID {id} não encontrado.");
+                throw new NoContentException($"Autor com ID {id} não encontrado.");
             }
 
             bool autorTemLivros = _autorRepository.AutorTemLivros(id);
 
             if (autorTemLivros)
             {
-                throw new Exception($"O autor com ID {id} possui livros associados e não pode ser excluído.");
+                throw new BadRequestException($"O autor com ID {id} possui livros associados e não pode ser excluído.");
             }
 
             _autorRepository.Delete(autor);
@@ -71,7 +72,7 @@ namespace p2_full_stack_2026.Services
 
             if (autor == null)
             {
-                throw new Exception($"Autor com ID {id} não encontrado.");
+                throw new NotFoundException($"Autor com ID {id} não encontrado.");
             }
 
             return new AutorResposta
@@ -91,7 +92,7 @@ namespace p2_full_stack_2026.Services
 
             if (autorExistente == null)
             {
-                throw new Exception($"Autor com ID {id} não encontrado.");
+                throw new NotFoundException($"Autor com ID {id} não encontrado.");
             }
 
             autorExistente.Nome = requisicao.Nome.Trim();
@@ -111,12 +112,12 @@ namespace p2_full_stack_2026.Services
         {
             if (string.IsNullOrWhiteSpace(requisicao.Nome))
             {
-                throw new ArgumentException("O nome do autor não pode ser nulo ou vazio.");
+                throw new NoContentException("O nome do autor não pode ser nulo ou vazio.");
             }
 
             if (string.IsNullOrWhiteSpace(requisicao.Nacionalidade))
             {
-                throw new ArgumentException("A nacionalidade do autor não pode ser nula ou vazia.");
+                throw new NoContentException("A nacionalidade do autor não pode ser nula ou vazia.");
             }
 
             string nomeCorreto = requisicao.Nome.Trim();
@@ -124,12 +125,12 @@ namespace p2_full_stack_2026.Services
 
             if (nomeCorreto.Length > 100)
             {
-                throw new ArgumentException("O nome do autor não pode ter mais de 100 caracteres.");
+                throw new BadRequestException("O nome do autor não pode ter mais de 100 caracteres.");
             }
 
             if (nacionalidadeCorreta.Length > 50)
             {
-                throw new ArgumentException("A nacionalidade do autor não pode ter mais de 50 caracteres.");
+                throw new BadRequestException("A nacionalidade do autor não pode ter mais de 50 caracteres.");
             }
         }
     }
