@@ -15,7 +15,7 @@ namespace p2_full_stack_2026.Services
             _livroRepository = livroRepository;
         }
 
-        public LivroResposta Create(LivroRequisicao requisicao)
+        public LivroResponse Create(LivroRequest requisicao)
         {
             ValidarAtributos(requisicao);
 
@@ -29,7 +29,7 @@ namespace p2_full_stack_2026.Services
 
             _livroRepository.Create(livro);
 
-            return new LivroResposta
+            return new LivroResponse
             {
                 Id = livro.Id,
                 Titulo = livro.Titulo,
@@ -58,11 +58,11 @@ namespace p2_full_stack_2026.Services
             _livroRepository.Delete(livro);
         }
 
-        public List<LivroResposta> GetAll()
+        public List<LivroResponse> GetAll()
         {
             var livros = _livroRepository.GetAll();
 
-            return livros.Select(livro => new LivroResposta
+            return livros.Select(livro => new LivroResponse
             {
                 Id = livro.Id,
                 Titulo = livro.Titulo,
@@ -72,12 +72,12 @@ namespace p2_full_stack_2026.Services
             }).ToList();
         }
 
-        public LivroResposta GetByAuthorId(int autorId)
+        public LivroResponse GetByAuthorId(int autorId)
         {
             throw new NotImplementedException();
         }
 
-        public LivroResposta GetById(int id)
+        public LivroResponse GetById(int id)
         {
             var livro = _livroRepository.GetById(id);
 
@@ -86,7 +86,7 @@ namespace p2_full_stack_2026.Services
                 throw new NotFoundException($"Livro com ID {id} não encontrado.");
             }
 
-            return new LivroResposta
+            return new LivroResponse
             {
                 Id = livro.Id,
                 Titulo = livro.Titulo,
@@ -96,12 +96,34 @@ namespace p2_full_stack_2026.Services
             };
         }
 
-        public LivroResposta Update(int id, LivroRequisicao requisicao)
+        public LivroResponse Update(int id, LivroRequest requisicao)
         {
-            throw new NotImplementedException();
+
+            ValidarAtributos(requisicao);
+
+            var livroExistente = _livroRepository.GetById(id);
+
+            if (livroExistente == null)
+            {
+                throw new NotFoundException($"Autor com ID {id} não encontrado.");
+            }
+
+            livroExistente.Titulo = requisicao.Titulo.Trim();
+            livroExistente.ISBN = requisicao.ISBN.Trim();
+
+            _livroRepository.Update(livroExistente);
+
+            return new LivroResponse
+            {
+                Id = livroExistente.Id,
+                Titulo = livroExistente.Titulo,
+                ISBN = livroExistente.ISBN,
+                AnoPublicacao = livroExistente.AnoPublicacao,
+                AutorId = livroExistente.AutorId
+            };
         }
 
-        private void ValidarAtributos(LivroRequisicao requisicao)
+        private void ValidarAtributos(LivroRequest requisicao)
         {
             if (string.IsNullOrWhiteSpace(requisicao.Titulo))
             {
@@ -114,13 +136,14 @@ namespace p2_full_stack_2026.Services
             }
 
             string tituloCorreto = requisicao.Titulo.Trim();
+            string ISBNCorreto = requisicao.ISBN.Trim();
 
             if (tituloCorreto.Length > 150)
             {
                 throw new BadRequestException("O título do livro não pode ter mais de 150 caracteres.");
             }
 
-            if (requisicao.ISBN.Length > 13)
+            if (ISBNCorreto.Length > 13)
             {
                 throw new BadRequestException("O ISBN do livro não pode ter mais de 13 caracteres.");
             }

@@ -4,15 +4,15 @@ namespace p2_full_stack_2026.Interfaces
 {
     public interface ILivroService
     {
-        public List<LivroResposta> GetAll();
+        public List<LivroResponse> GetAll();
 
-        public LivroResposta GetByAuthorId(int autorId);
+        public LivroResponse GetByAuthorId(int autorId);
 
-        public LivroResposta GetById(int id);
+        public LivroResponse GetById(int id);
 
-        public LivroResposta Create(LivroRequisicao requisicao);
+        public LivroResponse Create(LivroRequest requisicao);
 
-        public LivroResposta Update(int id, LivroRequisicao requisicao);
+        public LivroResponse Update(int id, LivroRequest requisicao);
 
         public void Delete(int id);
     }

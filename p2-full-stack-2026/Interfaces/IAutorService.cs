@@ -5,13 +5,13 @@ namespace p2_full_stack_2026.Interfaces
 {
     public interface IAutorService
     {
-        public List<AutorResposta> GetAll();
+        public List<AutorResponse> GetAll();
 
-        public AutorResposta GetById(int id);
+        public AutorResponse GetById(int id);
 
-        public AutorResposta Create(AutorRequisicao requisicao);
+        public AutorResponse Create(AutorRequest requisicao);
 
-        public AutorResposta Update(int id, AutorRequisicao requisicao);
+        public AutorResponse Update(int id, AutorRequest requisicao);
 
         public void Delete(int id);
     }

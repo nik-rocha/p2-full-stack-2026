@@ -1,26 +1,50 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\",
+  "WorkspaceRootPath": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|e:\\programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\repositories\\autorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\repositories\\autorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|e:\\programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\interfaces\\iautorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\interfaces\\iautorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\interfaces\\iautorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|e:\\programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\services\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\interfaces\\iemprestimorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\interfaces\\iemprestimorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\services\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\services\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|e:\\programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\services\\autorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\services\\autorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\services\\emprestimoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\services\\emprestimoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|e:\\programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\entities\\livroentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\entities\\livroentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\repositories\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\repositories\\livrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\repositories\\autorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\repositories\\autorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\controller\\emprestimocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\controller\\emprestimocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\controller\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\controller\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\interfaces\\iemprestimoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\interfaces\\iemprestimoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\interfaces\\ilivroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\interfaces\\ilivroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|c:\\users\\aula\\downloads\\p2-full-stack-2026\\p2-full-stack-2026\\entities\\emprestimoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F6BF01-9CD7-CF96-C0F0-5E84AD35F6A9}|p2-full-stack-2026\\p2-full-stack-2026.csproj|solutionrelative:p2-full-stack-2026\\entities\\emprestimoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,73 +54,158 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LivroEntity.cs",
-              "DocumentMoniker": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Entities\\LivroEntity.cs",
-              "RelativeDocumentMoniker": "p2-full-stack-2026\\Entities\\LivroEntity.cs",
-              "ToolTip": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Entities\\LivroEntity.cs",
-              "RelativeToolTip": "p2-full-stack-2026\\Entities\\LivroEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:15:20.64Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AutorRepository.cs",
-              "DocumentMoniker": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\AutorRepository.cs",
-              "RelativeDocumentMoniker": "p2-full-stack-2026\\Repositories\\AutorRepository.cs",
-              "ToolTip": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\AutorRepository.cs",
-              "RelativeToolTip": "p2-full-stack-2026\\Repositories\\AutorRepository.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:33:58.14Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "IAutorRepository.cs",
-              "DocumentMoniker": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
               "RelativeDocumentMoniker": "p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
-              "ToolTip": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
               "RelativeToolTip": "p2-full-stack-2026\\Interfaces\\IAutorRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:25:47.041Z",
+              "WhenOpened": "2026-11-24T01:23:17.555Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "LivroService.cs",
-              "DocumentMoniker": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\LivroService.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\LivroService.cs",
               "RelativeDocumentMoniker": "p2-full-stack-2026\\Services\\LivroService.cs",
-              "ToolTip": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\LivroService.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\LivroService.cs",
               "RelativeToolTip": "p2-full-stack-2026\\Services\\LivroService.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAmwEkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:07:47.336Z",
+              "WhenOpened": "2026-11-24T01:19:07.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AutorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\AutorRepository.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Repositories\\AutorRepository.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\AutorRepository.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Repositories\\AutorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:19:05.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LivroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\LivroRepository.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Repositories\\LivroRepository.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Repositories\\LivroRepository.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Repositories\\LivroRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:19:02.483Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "AutorService.cs",
-              "DocumentMoniker": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\AutorService.cs",
-              "RelativeDocumentMoniker": "p2-full-stack-2026\\Services\\AutorService.cs",
-              "ToolTip": "E:\\Programa\u00E7\u00E3o\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\AutorService.cs",
-              "RelativeToolTip": "p2-full-stack-2026\\Services\\AutorService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAwwFUAAAAyAAAAAAAAAA==",
+              "Title": "EmprestimoService.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\EmprestimoService.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Services\\EmprestimoService.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Services\\EmprestimoService.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Services\\EmprestimoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-22T19:13:55.07Z",
+              "WhenOpened": "2026-11-24T01:18:51.112Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ILivroService.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\ILivroService.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Interfaces\\ILivroService.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\ILivroService.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Interfaces\\ILivroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:17:40.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmprestimoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IEmprestimoRepository.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Interfaces\\IEmprestimoRepository.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IEmprestimoRepository.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Interfaces\\IEmprestimoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:15:57.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmprestimoEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Entities\\EmprestimoEntity.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Entities\\EmprestimoEntity.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Entities\\EmprestimoEntity.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Entities\\EmprestimoEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:15:45.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmprestimoService.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IEmprestimoService.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Interfaces\\IEmprestimoService.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Interfaces\\IEmprestimoService.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Interfaces\\IEmprestimoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:05:17.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmprestimoController.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Controller\\EmprestimoController.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Controller\\EmprestimoController.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Controller\\EmprestimoController.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Controller\\EmprestimoController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:04:40.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Controller\\LivroController.cs",
+              "RelativeDocumentMoniker": "p2-full-stack-2026\\Controller\\LivroController.cs",
+              "ToolTip": "C:\\Users\\Aula\\Downloads\\p2-full-stack-2026\\p2-full-stack-2026\\Controller\\LivroController.cs",
+              "RelativeToolTip": "p2-full-stack-2026\\Controller\\LivroController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T01:04:42.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }

@@ -38,7 +38,7 @@ namespace p2_full_stack_2026.Controller
         }
 
         [HttpPost]
-        public IActionResult Create([FromBody] AutorRequisicao requisicao)
+        public IActionResult Create([FromBody] AutorRequest requisicao)
         {
             try
             {
@@ -52,7 +52,7 @@ namespace p2_full_stack_2026.Controller
         }
 
         [HttpPut("{id:int}")]
-        public IActionResult Update(int id, [FromBody] AutorRequisicao requisicao)
+        public IActionResult Update(int id, [FromBody] AutorRequest requisicao)
         {
             try
             {

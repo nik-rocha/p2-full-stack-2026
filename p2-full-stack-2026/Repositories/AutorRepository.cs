@@ -44,12 +44,6 @@ namespace p2_full_stack_2026.Repositories
             return autor;
         }
 
-        public AutorEntity Update(int id, AutorEntity autor)
-        {
-            _context.SaveChanges();
-            return autor;
-        }
-
         public AutorEntity Update(AutorEntity autor)
         {
             _context.Autor.Update(autor);

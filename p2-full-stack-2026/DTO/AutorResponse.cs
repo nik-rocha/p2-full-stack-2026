@@ -1,6 +1,6 @@
 ﻿namespace p2_full_stack_2026.DTO
 {
-    public class AutorResposta
+    public class AutorResponse
     {
         public int Id { get; set; }
         public string Nome { get; set; }

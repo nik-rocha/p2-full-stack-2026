@@ -14,7 +14,7 @@ namespace p2_full_stack_2026.Services
             _autorRepository = autorRepository;
         }
 
-        public AutorResposta Create(AutorRequisicao requisicao)
+        public AutorResponse Create(AutorRequest requisicao)
         {
             ValidarAtributos(requisicao);
 
@@ -26,7 +26,7 @@ namespace p2_full_stack_2026.Services
 
             _autorRepository.Create(autor);
 
-            return new AutorResposta
+            return new AutorResponse
             {
                 Id = autor.Id,
                 Nome = autor.Nome,
@@ -54,11 +54,11 @@ namespace p2_full_stack_2026.Services
             _autorRepository.Delete(autor);
         }
 
-        public List<AutorResposta> GetAll()
+        public List<AutorResponse> GetAll()
         {
             var autores = _autorRepository.GetAll();
 
-            return autores.Select(autor => new AutorResposta
+            return autores.Select(autor => new AutorResponse
             {
                 Id = autor.Id,
                 Nome = autor.Nome,
@@ -66,7 +66,7 @@ namespace p2_full_stack_2026.Services
             }).ToList();
         }
 
-        public AutorResposta GetById(int id)
+        public AutorResponse GetById(int id)
         {
             var autor = _autorRepository.GetById(id);
 
@@ -75,7 +75,7 @@ namespace p2_full_stack_2026.Services
                 throw new NotFoundException($"Autor com ID {id} não encontrado.");
             }
 
-            return new AutorResposta
+            return new AutorResponse
             {
                 Id = autor.Id,
                 Nome = autor.Nome,
@@ -83,7 +83,7 @@ namespace p2_full_stack_2026.Services
             };
         }
 
-        public AutorResposta Update(int id, AutorRequisicao requisicao)
+        public AutorResponse Update(int id, AutorRequest requisicao)
         {
 
             ValidarAtributos(requisicao);
@@ -100,7 +100,7 @@ namespace p2_full_stack_2026.Services
 
             _autorRepository.Update(autorExistente);
 
-            return new AutorResposta
+            return new AutorResponse
             {
                 Id = autorExistente.Id,
                 Nome = autorExistente.Nome,
@@ -108,7 +108,7 @@ namespace p2_full_stack_2026.Services
             };
         }
 
-        private void ValidarAtributos(AutorRequisicao requisicao)
+        private void ValidarAtributos(AutorRequest requisicao)
         {
             if (string.IsNullOrWhiteSpace(requisicao.Nome))
             {
