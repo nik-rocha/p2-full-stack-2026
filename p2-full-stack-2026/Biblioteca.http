@@ -1,0 +1,124 @@
+
+@host = http://localhost:5132
+
+### ===== AUTORES =====
+
+### 1. Listar autores
+GET {{host}}/api/autores
+
+### 2. Buscar autor por id
+GET {{host}}/api/autores/1
+
+### 3. Criar autor
+POST {{host}}/api/autores
+Content-Type: application/json
+
+{
+  "nome": "Machado de Assis",
+  "nacionalidade": "Brasileira"
+}
+
+### 4. Atualizar autor
+PUT {{host}}/api/autores/1
+Content-Type: application/json
+
+{
+  "nome": "Machado de Assis",
+  "nacionalidade": "Brasileira"
+}
+
+### 5. Excluir autor
+DELETE {{host}}/api/autores/1
+
+### ===== LIVROS =====
+
+### 6. Listar livros
+GET {{host}}/api/livros
+
+### 7. Listar livros por autor
+GET {{host}}/api/livros?autorId=1
+
+### 8. Buscar livro por id
+GET {{host}}/api/livros/1
+
+### 9. Criar livro
+POST {{host}}/api/livros
+Content-Type: application/json
+
+{
+  "titulo": "Dom Casmurro",
+  "isbn": "9788535910663",
+  "anoPublicacao": 1899,
+  "autorId": 1
+}
+
+### 10. Atualizar livro
+PUT {{host}}/api/livros/1
+Content-Type: application/json
+
+{
+  "titulo": "Dom Casmurro",
+  "isbn": "9788535910663",
+  "anoPublicacao": 1899,
+  "autorId": 1
+}
+
+### 11. Excluir livro
+DELETE {{host}}/api/livros/1
+
+### ===== EMPRESTIMOS =====
+
+### 12. Listar empréstimos
+GET {{host}}/api/emprestimos
+
+### 13. Listar somente abertos
+GET {{host}}/api/emprestimos?somenteAbertos=true
+
+### 14. Buscar empréstimo por id
+GET {{host}}/api/emprestimos/1
+
+### 15. Emprestar livro
+POST {{host}}/api/emprestimos
+Content-Type: application/json
+
+{
+  "livroId": 1,
+  "nomeLeitor": "Maria Souza"
+}
+
+### 16. Devolver livro
+PUT {{host}}/api/emprestimos/1/devolucao
+
+
+
+###===== ERROS =====
+
+### 400 - nome vazio
+POST {{host}}/api/autores
+Content-Type: application/json
+
+{ "nome": "   ", "nacionalidade": "Brasileira" }
+
+### 400 - ISBN inválido
+POST {{host}}/api/livros
+Content-Type: application/json
+
+{ "titulo": "Teste", "isbn": "123", "anoPublicacao": 2000, "autorId": 1 }
+
+### 404 - autor inexistente
+POST {{host}}/api/livros
+Content-Type: application/json
+
+{ "titulo": "Teste", "isbn": "1234567890123", "anoPublicacao": 2000, "autorId": 999 }
+
+### 409 - emprestar livro já emprestado (rode o emprestar 2x)
+POST {{host}}/api/emprestimos
+Content-Type: application/json
+
+{ "livroId": 1, "nomeLeitor": "João" }
+
+### 409 - excluir autor que tem livros
+DELETE {{host}}/api/autores/1
+
+### 409 - devolver duas vezes
+PUT {{host}}/api/emprestimos/1/devolucao

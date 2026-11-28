@@ -8,7 +8,7 @@ namespace p2_full_stack_2026.Services
     public class AutorService : IAutorService
     {
         private readonly IAutorRepository _autorRepository;
-
+            
         public AutorService(IAutorRepository autorRepository)
         {
             _autorRepository = autorRepository;

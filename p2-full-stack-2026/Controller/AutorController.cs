@@ -5,7 +5,7 @@ using p2_full_stack_2026.Interfaces;
 namespace p2_full_stack_2026.Controller
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/autores")]
     public class AutorController : ControllerBase
     {
         private readonly IAutorService _autorService;

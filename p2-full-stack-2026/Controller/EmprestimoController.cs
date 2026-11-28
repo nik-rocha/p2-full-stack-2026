@@ -7,7 +7,7 @@ using p2_full_stack_2026.Services;
 namespace p2_full_stack_2026.Controller
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/emprestimos")]
     public class EmprestimoController : ControllerBase
     {
         private readonly IEmprestimoService _emprestimoService;

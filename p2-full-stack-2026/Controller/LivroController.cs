@@ -5,7 +5,7 @@ using p2_full_stack_2026.Interfaces;
 namespace p2_full_stack_2026.Controller
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("api/livros")]
     public class LivroController : ControllerBase
     {
         private readonly ILivroService _livroService;

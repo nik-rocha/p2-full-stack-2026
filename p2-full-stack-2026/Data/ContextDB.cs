@@ -7,15 +7,15 @@ namespace p2_full_stack_2026.Data
     {
         public ContextDB(DbContextOptions<ContextDB> options) : base(options) { }
 
-        public DbSet<AutorEntity> Autor;
-        public DbSet<EmprestimoEntity> Emprestimos;
-        public DbSet<LivroEntity> Livros;
+        public DbSet<AutorEntity> Autor { get; set; }
+        public DbSet<EmprestimoEntity> Emprestimos { get; set; }
+        public DbSet<LivroEntity> Livros { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<AutorEntity>().ToTable("autor");
-            modelBuilder.Entity<EmprestimoEntity>().ToTable("emprestimo");
-            modelBuilder.Entity<LivroEntity>().ToTable("livro");
+            modelBuilder.Entity<AutorEntity>().ToTable("Autores");
+            modelBuilder.Entity<EmprestimoEntity>().ToTable("Emprestimos");
+            modelBuilder.Entity<LivroEntity>().ToTable("Livros");
 
             modelBuilder.Entity<AutorEntity>()
                 .HasKey(autor => autor.Id);
@@ -29,12 +29,16 @@ namespace p2_full_stack_2026.Data
             modelBuilder.Entity<AutorEntity>()
                 .HasMany<LivroEntity>(livro => livro.Livros)
                 .WithOne(Livro => Livro.Autor)
-                .HasForeignKey(livro => livro.AutorId);
+                .HasForeignKey(livro => livro.AutorId)
+                .IsRequired()
+                .OnDelete(DeleteBehavior.Restrict);
 
             modelBuilder.Entity<LivroEntity>()
                .HasMany(livro => livro.Emprestimos)
                .WithOne(emprestimo => emprestimo.Livro)
-               .HasForeignKey(emprestimo => emprestimo.LivroId);
+               .HasForeignKey(emprestimo => emprestimo.LivroId)
+               .IsRequired()
+               .OnDelete(DeleteBehavior.Restrict);
 
 
             modelBuilder.Entity<AutorEntity>(autor =>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("p2-full-stack-2026")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85eae5ebd6053c4ccab435a31dc52a53813f7420")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67073b8cda022610dc6bf507cfd3cef61334bb0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("p2-full-stack-2026")]
 [assembly: System.Reflection.AssemblyTitleAttribute("p2-full-stack-2026")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

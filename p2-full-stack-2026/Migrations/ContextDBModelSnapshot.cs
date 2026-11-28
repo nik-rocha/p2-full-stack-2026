@@ -32,15 +32,17 @@ namespace p2_full_stack_2026.Migrations
 
                     b.Property<string>("Nacionalidade")
                         .IsRequired()
-                        .HasColumnType("longtext");
+                        .HasMaxLength(50)
+                        .HasColumnType("varchar(50)");
 
                     b.Property<string>("Nome")
                         .IsRequired()
-                        .HasColumnType("longtext");
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
 
                     b.HasKey("Id");
 
-                    b.ToTable("autor", (string)null);
+                    b.ToTable("Autores", (string)null);
                 });
 
             modelBuilder.Entity("p2_full_stack_2026.Entities.EmprestimoEntity", b =>
@@ -62,13 +64,14 @@ namespace p2_full_stack_2026.Migrations
 
                     b.Property<string>("NomeLeitor")
                         .IsRequired()
-                        .HasColumnType("longtext");
+                        .HasMaxLength(100)
+                        .HasColumnType("varchar(100)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("LivroId");
 
-                    b.ToTable("emprestimo", (string)null);
+                    b.ToTable("Emprestimos", (string)null);
                 });
 
             modelBuilder.Entity("p2_full_stack_2026.Entities.LivroEntity", b =>
@@ -87,17 +90,22 @@ namespace p2_full_stack_2026.Migrations
 
                     b.Property<string>("ISBN")
                         .IsRequired()
-                        .HasColumnType("longtext");
+                        .HasMaxLength(13)
+                        .HasColumnType("varchar(13)");
 
                     b.Property<string>("Titulo")
                         .IsRequired()
-                        .HasColumnType("longtext");
+                        .HasMaxLength(150)
+                        .HasColumnType("varchar(150)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("AutorId");
 
-                    b.ToTable("livro", (string)null);
+                    b.HasIndex("ISBN")
+                        .IsUnique();
+
+                    b.ToTable("Livros", (string)null);
                 });
 
             modelBuilder.Entity("p2_full_stack_2026.Entities.EmprestimoEntity", b =>
@@ -105,7 +113,7 @@ namespace p2_full_stack_2026.Migrations
                     b.HasOne("p2_full_stack_2026.Entities.LivroEntity", "Livro")
                         .WithMany("Emprestimos")
                         .HasForeignKey("LivroId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Livro");
@@ -116,7 +124,7 @@ namespace p2_full_stack_2026.Migrations
                     b.HasOne("p2_full_stack_2026.Entities.AutorEntity", "Autor")
                         .WithMany("Livros")
                         .HasForeignKey("AutorId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Autor");

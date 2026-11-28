@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace p2_full_stack_2026.Migrations
 {
     /// <inheritdoc />
-    public partial class inicial2 : Migration
+    public partial class Inicial : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -16,93 +16,99 @@ namespace p2_full_stack_2026.Migrations
                 .Annotation("MySql:CharSet", "utf8mb4");
 
             migrationBuilder.CreateTable(
-                name: "autor",
+                name: "Autores",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
-                    Nome = table.Column<string>(type: "longtext", nullable: false)
+                    Nome = table.Column<string>(type: "varchar(100)", maxLength: 100, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4"),
-                    Nacionalidade = table.Column<string>(type: "longtext", nullable: false)
+                    Nacionalidade = table.Column<string>(type: "varchar(50)", maxLength: 50, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4")
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_autor", x => x.Id);
+                    table.PrimaryKey("PK_Autores", x => x.Id);
                 })
                 .Annotation("MySql:CharSet", "utf8mb4");
 
             migrationBuilder.CreateTable(
-                name: "livro",
+                name: "Livros",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
-                    Titulo = table.Column<string>(type: "longtext", nullable: false)
+                    Titulo = table.Column<string>(type: "varchar(150)", maxLength: 150, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4"),
-                    ISBN = table.Column<string>(type: "longtext", nullable: false)
+                    ISBN = table.Column<string>(type: "varchar(13)", maxLength: 13, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4"),
                     AnoPublicacao = table.Column<int>(type: "int", nullable: false),
                     AutorId = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_livro", x => x.Id);
+                    table.PrimaryKey("PK_Livros", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_livro_autor_AutorId",
+                        name: "FK_Livros_Autores_AutorId",
                         column: x => x.AutorId,
-                        principalTable: "autor",
+                        principalTable: "Autores",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                 })
                 .Annotation("MySql:CharSet", "utf8mb4");
 
             migrationBuilder.CreateTable(
-                name: "emprestimo",
+                name: "Emprestimos",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
                     LivroId = table.Column<int>(type: "int", nullable: false),
-                    NomeLeitor = table.Column<string>(type: "longtext", nullable: false)
+                    NomeLeitor = table.Column<string>(type: "varchar(100)", maxLength: 100, nullable: false)
                         .Annotation("MySql:CharSet", "utf8mb4"),
                     DataEmprestimo = table.Column<DateTime>(type: "datetime(6)", nullable: false),
                     DataDevolucao = table.Column<DateTime>(type: "datetime(6)", nullable: true)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_emprestimo", x => x.Id);
+                    table.PrimaryKey("PK_Emprestimos", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_emprestimo_livro_LivroId",
+                        name: "FK_Emprestimos_Livros_LivroId",
                         column: x => x.LivroId,
-                        principalTable: "livro",
+                        principalTable: "Livros",
                         principalColumn: "Id",
                         onDelete: ReferentialAction.Cascade);
                 })
                 .Annotation("MySql:CharSet", "utf8mb4");
 
             migrationBuilder.CreateIndex(
-                name: "IX_emprestimo_LivroId",
-                table: "emprestimo",
+                name: "IX_Emprestimos_LivroId",
+                table: "Emprestimos",
                 column: "LivroId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_livro_AutorId",
-                table: "livro",
+                name: "IX_Livros_AutorId",
+                table: "Livros",
                 column: "AutorId");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Livros_ISBN",
+                table: "Livros",
+                column: "ISBN",
+                unique: true);
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "emprestimo");
+                name: "Emprestimos");
 
             migrationBuilder.DropTable(
-                name: "livro");
+                name: "Livros");
 
             migrationBuilder.DropTable(
-                name: "autor");
+                name: "Autores");
         }
     }
 }

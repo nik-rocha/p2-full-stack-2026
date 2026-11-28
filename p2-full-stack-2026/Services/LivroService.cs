@@ -105,7 +105,7 @@ namespace p2_full_stack_2026.Services
 
             if (livroExistente == null)
             {
-                throw new NotFoundException($"Autor com ID {id} não encontrado.");
+                throw new NotFoundException($"Livro com ID {id} não encontrado.");
             }
 
             livroExistente.Titulo = requisicao.Titulo.Trim();
